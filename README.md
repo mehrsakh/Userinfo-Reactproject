@@ -16,6 +16,12 @@ src/
 │ └── UserInfo.module.css # Styles for the user card
 └── index.js # Entry point of the app
 
+Usage:
+
+Add or modify <UserInfo /> components in App.jsx with props:
+
+<UserInfo name="Alice" city="London" age={25} />
+<UserInfo name="Bob" city="Paris" age={28} />
 
 ## Installation & Usage
 
