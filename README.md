@@ -3,13 +3,6 @@ README.md
 
 A simple React project that displays user information as modern, stylish cards.
 
-## Features
-- Display multiple cards with different user info (name, city, age)
-- Modern **glassmorphism** design with soft shadows
-- Hover effects with smooth animation
-- Cards arranged side by side using Flexbox
-- Uses **CSS Modules** for scoped, conflict-free styling
-
 
 
 ## Project Structure
@@ -25,10 +18,6 @@ src/
 
 
 ## Installation & Usage
-1. Clone the repository:
-```bash
-git clone https://github.com/yourusername/user-info.git
-
 
 Navigate to the project folder:
 
